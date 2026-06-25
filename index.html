@@ -1,0 +1,315 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ItemW | Jual-Beli Barang Preloved.</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body class="bg-secondary">
+    <div class="container p-0 mb-4 mt-4 rounded-3 shadow bg-white">
+        
+    <!--menu-->
+        
+        <nav class="d-md-flex p-4">
+            <div><h1>ItemW.</h1></div>
+            <div class="ms-auto my-auto">
+                <ul class="list-inline m-0">
+                    <li class="list-inline-item mx-md-3"><a href="#katalog" class="text-decoration-none text-dark fw-bold">Produk</a></li>
+                    <li class="list-inline-item mx-md-3"><a href="#aturan" class="text-decoration-none text-dark fw-bold">Aturan</a></li>
+                    <li class="list-inline-item mx-md-3"><a href="#tentang" class="text-decoration-none text-dark fw-bold">Tentang Kami</a></li>
+                </ul>
+            </div>
+        </nav>
+
+    <!--banner-->
+
+        <div class="px-4 mb-4 position-relative overflow-hidden rounded-3">
+            <img src="images/bannner.jpg" class="w-100 rounded-3">
+        <div class="position-absolute top-50 start-0 translate-middle-y ps-5">
+        <h1 class="fw-bold text-white display-4 mb-0" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.5); line-height: 1.15;">
+            WELCOME TO<br>ItemW
+        </h1>
+    </div>
+</div>
+
+    <!--katalog-->
+    <div class="px-4 mb-3">
+        <h3 class="text-center" id="katalog">Produk</h3>
+        <div class="text-center w-50 mx-auto fw-light ">Barang Bekas Seperti Baru dijamin Amanah 1000%, tidak menerima barang hasil jarahan</div>
+    </div>
+
+    <div class="px-4 mb-3">
+        <div class="d-flex">
+            <select id="filterHarga" class="form-select me-3" style="max-width: 200px;">
+                <option value="">Semua Harga</option>
+                <option value="0-1000000">Rp 0 - 1.000.000</option>
+                <option value="1000000-3000000">Rp 1.000.000 - 3.000.000</option>
+                <option value="3000000-5000000">Rp 3.000.000 - 5.000.000</option>
+                <option value="5000000-999999999">Rp 5.000.000 ke atas</option>
+            </select>
+            <form id="formCari" class="d-flex flex-grow-1">
+                <input type="text" id="searchInput" class="form-control shadow flex-grow-1" placeholder="Cari nama barang...">
+                <button type="submit" class="btn btn-primary ms-2">Cari</button>
+            </form>
+        </div>
+    </div>
+        <div id="noResult" class="text-center text-muted d-none mb-4">Barang tidak ditemukan.</div>
+
+        <div class="row row-cols-md-3 row-cols-2 gx-5 p-5" id="daftarProduk">
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku1.jpg" class="card-img-top" >
+                    <div class="card-body">
+                        <p class="card-text">1Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <div class="d-none deskripsi"><p>1Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus aliquid quibusdam ab pariatur illo consequuntur assumenda. Aliquam doloremque rem voluptatibus quo itaque odio libero deserunt officiis provident, nobis repellendus debitis?</p></div>
+                    <div class="card-footer d-md-flex">
+                        <a class="btn btn-primary d-block btnDetail">Detail</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center harga">Rp. 1.000.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku2.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <p class="card-text">2Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <div class="d-none deskripsi"><p>2Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus aliquid quibusdam ab pariatur illo consequuntur assumenda. Aliquam doloremque rem voluptatibus quo itaque odio libero deserunt officiis provident, nobis repellendus debitis?</p></div>
+                    <div class="card-footer d-md-flex">
+                        <a class="btn btn-primary d-block btnDetail">Detail</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center harga">Rp. 2.000.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku3.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <p class="card-text">3Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <div class="d-none deskripsi"><p>3Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus aliquid quibusdam ab pariatur illo consequuntur assumenda. Aliquam doloremque rem voluptatibus quo itaque odio libero deserunt officiis provident, nobis repellendus debitis?</p></div>
+                    <div class="card-footer d-md-flex">
+                        <a class="btn btn-primary d-block btnDetail">Detail</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center harga">Rp. 3.000.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku4.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <p class="card-text">4Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <div class="d-none deskripsi"><p>4Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus aliquid quibusdam ab pariatur illo consequuntur assumenda. Aliquam doloremque rem voluptatibus quo itaque odio libero deserunt officiis provident, nobis repellendus debitis?</p></div>
+                    <div class="card-footer d-md-flex">
+                        <a class="btn btn-primary d-block btnDetail">Detail</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center harga">Rp. 4.000.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku5.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <p class="card-text">5Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <div class="d-none deskripsi"><p>5Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus aliquid quibusdam ab pariatur illo consequuntur assumenda. Aliquam doloremque rem voluptatibus quo itaque odio libero deserunt officiis provident, nobis repellendus debitis?</p></div>
+                    <div class="card-footer d-md-flex">
+                        <a class="btn btn-primary d-block btnDetail">Detail</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center harga">Rp. 5.000.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku6.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <p class="card-text">6Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <div class="d-none deskripsi"><p>6Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus aliquid quibusdam ab pariatur illo consequuntur assumenda. Aliquam doloremque rem voluptatibus quo itaque odio libero deserunt officiis provident, nobis repellendus debitis?</p></div>
+                    <div class="card-footer d-md-flex">
+                        <a class="btn btn-primary d-block btnDetail">Detail</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center harga">Rp. 6.000.000</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+            <!--aturan jir-->
+
+           <div id="aturan" class="px-4 py-5 bg-secondary">
+                <div class="mx-auto" style="max-width: 900px;">
+                    <h3 class="text-white text-center mb-4">Aturan</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="bg-white bg-opacity-10 rounded-3 p-4 h-100 text-white">
+                                <div class="d-flex align-items-start mb-3">
+                                    <img src="images/about-us.png" style="width: 60px; height: auto;" class="me-3 flex-shrink-0">
+                                    <p class="fw-bold mb-0">INFO PENTING SEBELUM MEMBELI BARANG PRELOVED</p>
+                                </div>
+                                <ol class="mb-0 ps-3">
+                                    <li class="mb-1">Tanyakan ke seller informasi detail mengenai fragrance, pastikan barangnya sesuai</li>
+                                    <li class="mb-1">Utamakan COD atau request via oren/ijo ke seller (JANGAN TRANSFER KE REKENING PRIBADI DULUAN)</li>
+                                    <li class="mb-1">Hati-hati barang palsu! Selalu cek produk sebelum selesaikan pesanan (adanya kesalahan produk dari seller bukan menjadi tanggungjawab admin)</li>
+                                    <li>Enjoy!!!!!</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-white bg-opacity-10 rounded-3 p-4 h-100 text-white">
+                                <div class="d-flex align-items-start mb-3">
+                                    <img src="images/order.png" style="width: 60px; height: auto;" class="me-3 flex-shrink-0">
+                                    <p class="fw-bold mb-0">INFO PENTING MENJUAL BARANG PRELOVED</p>
+                                </div>
+                                <ol class="mb-0 ps-3">
+                                    <li class="mb-1">Tanyakan ke admin, pastikan barangnya sesuai dan layak</li>
+                                    <li class="mb-1">Harus punya link toko ijo/oren sendiri!!!</li>
+                                    <li class="mb-1">Mewajibkan untuk membuat video packaging produk</li>
+                                    <li>Enjoy!!!!!</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <!--Tentang Kami-->
+        
+        <div class="px-4 mb-3">
+            <h3 class="text-center" id="tentang">Tentang Kami</h3>
+            <div class="text-center w-50 mx-auto fw-light ">Berikut Adalah Admin-admin yang Bisa Kalian Hubungi</div>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-4 gx-4 gy-4 p-5" id="daftarProduk">
+           <div class="col mb-5">
+    <div class="card shadow">
+        <img src="images/buku1.jpg" class="card-img-top">
+        <div class="card-body">
+            <ul class="list-unstyled mb-0 text-center">
+                <li class="mb-1 fw-bold">ERIK HERLINA</li>
+                <li class="mb-1">erik1140@gmail.com</li>
+                <li>+62138337747</li>
+            </ul>
+        </div>
+    </div>
+</div>
+    <div class="col mb-5">
+        <div class="card shadow" >
+            <img src="images/buku2.jpg" class="card-img-top">
+            <div class="card-body">
+                <ul class="list-unstyled mb-0 text-center">
+                        <li class="mb-1 fw-bold">NOEL PAKPAHAN</li>
+                        <li class="mb-1">noel1140@gmail.com</li>
+                        <li>+6213833798897</li>
+                    </ul>                    
+                </div>
+            </div>
+        </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku3.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <ul class="list-unstyled mb-0 text-center">
+                            <li class="mb-1 fw-bold">NAAFI</li>
+                            <li class="mb-1">erik1140@gmail.com</li>
+                            <li>+621383338837</li>
+                        </ul>                    
+                    </div>
+                </div>
+            </div>
+            <div class="col mb-5">
+                <div class="card shadow" >
+                    <img src="images/buku4.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <ul class="list-unstyled mb-0 text-center">
+                            <li class="mb-1 fw-bold">Irf k</li>
+                            <li class="mb-1">irfank1140@gmail.com</li>
+                            <li>+62138333747</li>
+                        </ul>  
+                    </div>
+                </div>
+            </div>
+            </div>
+
+            <!--footer-->
+
+            <div class="position-relative" style="background-color: #0b5ed7;">
+    <div class="position-absolute top-0 start-0 w-100" style="height: 5px; background-color: #fd7e14;"></div>
+
+    <div class="px-4 py-5 mx-auto" style="max-width: 1100px;">
+        <h2 class="fw-bold text-white mb-2" style="font-size: 2.2rem;">Mengapa Memilih ItemW?</h2>
+        <p class="text-white-50 mb-5">Tempat jual-beli barang preloved yang aman, lengkap, dan terpercaya untuk Anda.</p>
+
+        <div class="row g-4">
+            <div class="col-md-3">
+                <h5 class="fw-bold text-white">Aman dan Terpercaya</h5>
+                <p class="text-white-50 small">
+                    Setiap transaksi didampingi panduan COD dan rekber, sehingga proses jual-beli barang preloved jadi lebih aman dan tenang.
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h5 class="fw-bold text-white">Harga Lebih Hemat</h5>
+                <p class="text-white-50 small">
+                    Dapatkan barang berkualitas dengan harga jauh lebih murah dibanding membeli baru, tanpa mengurangi kualitasnya.
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h5 class="fw-bold text-white">Pilihan Barang Lengkap</h5>
+                <p class="text-white-50 small">
+                    Ragam kategori barang preloved tersedia, mulai dari fashion, perlengkapan rumah, hingga kebutuhan harian.
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h5 class="fw-bold text-white">Kepuasan Terjamin</h5>
+                <p class="text-white-50 small">
+                    Barang dicek sebelum sampai ke tangan pembeli, sehingga kualitas dan kepuasan pelanggan selalu menjadi prioritas kami.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+            <!--copyright jir-->
+
+            <div class="text-center" style="background-color: #0b5ed7;" >
+                <p class="text-white">&copy; 2026 ItemW | Jual-Beli Barang Preloved.</p>
+            </div>
+
+        </div>
+
+        <!--modal -->
+
+        <button type="button" class="btn btn-primary d-none btnModal" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        Launch demo modal
+        </button>
+
+ <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+   <div class="modal-dialog modal-xl"> 
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5 modalTitle" id="exampleModalLabel"></h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body row">
+                <div class="modalImage col-md-6"></div>
+                <div class="col-md-6 col-12">
+                    <div class="modalDeskripsi"></div>
+                    <div class="d-md-flex mt-3">
+                        <a href="" target="_blank" class="btn btn-sm btn-warning d-block btnBeli">Beli Produk</a>
+                        <span class="ms-auto text-danger fw-bold d-block text-center modalHarga"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="javascript/main.js"></script>
+  </body>
+</html>
